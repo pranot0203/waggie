@@ -1,0 +1,156 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="logo" viewBox="0 0 1536 1024"><path d="__LOGO_PATH__" fill-rule="evenodd"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7C19.5 15.9 12 20.5 12 20.5z" fill="currentColor"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.2c3 4 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 3-7 6-11z" fill="currentColor"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><g fill="currentColor"><rect x="2.5" y="8" width="3.4" height="8" rx="1.4"/><rect x="18.1" y="8" width="3.4" height="8" rx="1.4"/><rect x="5.5" y="10.6" width="13" height="2.8" rx="1.2"/></g></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.6 2.8 5.8 13.4h5l-1.4 7.8 7.8-10.6h-5z" fill="currentColor"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.7 6 6.5.6-4.9 4.4 1.4 6.4L12 16.9l-5.7 3.3 1.4-6.4-4.9-4.4 6.5-.6z" fill="currentColor"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+    <filter id="wobble" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="2" seed="4" result="n">
+        <animate attributeName="baseFrequency" dur="2.6s" values="0.009;0.017;0.009" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="20" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>
+
+<noscript><style>.loader{display:none!important}.word3d{aspect-ratio:auto!important;width:auto!important}.word3d .w-fallback{display:block!important;font-family:var(--serif);font-style:italic;font-size:clamp(64px,12vw,200px);line-height:.95;text-align:center}</style></noscript>
+<script>setTimeout(function(){if(!window.__wrBooted){document.documentElement.classList.add('no-gl');var l=document.getElementById('loader');if(l)l.remove();}},10000);</script>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-card">
+    <svg class="loader-logo" viewBox="0 0 1536 1024"><use href="#logo" filter="url(#wobble)"/></svg>
+    <p class="loader-line">Warming up <span id="pct">0</span>%</p>
+  </div>
+</div>
+
+<div class="frame" aria-hidden="true"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="nav-logo" href="#top" data-goto="top" aria-label="Wiggle Room, back to the top"><svg viewBox="0 0 1536 1024" aria-hidden="true"><use href="#logo"/></svg></a>
+  <div class="nav-end">
+    <button class="sound-btn" id="sound" type="button" aria-pressed="false" aria-label="Sound effects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z" fill="currentColor"/><path class="wave" d="M15.5 9.2c1.3 1.6 1.3 4 0 5.6M18.3 6.8c2.6 3 2.6 7.4 0 10.4"/></svg>
+    </button>
+    <a class="pill" id="header-waitlist" href="#waitlist-form">Join the waitlist</a>
+  </div>
+</header>
+<div class="boop" id="boop" aria-hidden="true">boop!</div>
+<div class="cue-wrap" id="cueWrap"><a class="scroll-cue" id="cue" href="#sweaty" data-goto="sweaty">Scroll down<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v13M6.5 12.5 12 18l5.5-5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+
+<main class="story" id="story">
+  <section class="hero" id="top" aria-labelledby="t-hero">
+    <div class="hero-stage" id="heroStage">
+      <p class="lead"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg>Let’s be honest.</p>
+      <figure class="photo hero-photo" id="heroPhoto"><img decoding="async" src="assets/hero.webp" alt="A fuzzy felt character slumped on a gym bench, worn out" width="2048" height="1143"></figure>
+      <h1 class="mega" id="t-hero">The gym is <em>exhausting.</em></h1>
+    </div>
+  </section>
+
+  <section class="chapter" id="sweaty">
+    <h2 class="sr-only">Find gyms sweaty and overwhelming? We’ve got a space for you.</h2>
+    <div class="ch-head" aria-hidden="true">
+      <svg class="ico"><use href="#i-drop"/></svg>
+      <p class="serif-word">Find gyms</p>
+      <div class="word3d" data-word="sweaty" style="--ratio:5.179"><span class="w-fallback">sweaty</span></div>
+      <p class="ch-copy">and overwhelming? We’ve got a space for you.</p>
+    </div>
+    <div class="ch-photos single">
+      <figure class="photo" data-tilt="3"><img decoding="async" src="assets/pain-crowded.webp" alt="A crowded gym full of sweaty, stressed fuzzy characters" width="2048" height="1143" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="chapter flip" id="expert">
+    <h2 class="sr-only">Not an expert at fitness? We are here for you.</h2>
+    <div class="ch-head" aria-hidden="true">
+      <svg class="ico"><use href="#i-bell"/></svg>
+      <p class="serif-word">Not an</p>
+      <div class="word3d" data-word="expert" style="--ratio:5.256"><span class="w-fallback">expert</span></div>
+      <p class="ch-copy">at fitness? We are here for you.</p>
+    </div>
+    <div class="ch-photos single">
+      <figure class="photo" data-tilt="-3"><img decoding="async" src="assets/pain-expert.webp" alt="A buff character lifting weights next to a nervous beginner" width="2048" height="1143" loading="lazy"></figure>
+      <span class="sticker" aria-hidden="true"><span>here<br>for you</span></span>
+    </div>
+  </section>
+
+  <section class="chapter" id="hate">
+    <h2 class="sr-only">Do you hate exercise? Us too. And there’s no shame in that.</h2>
+    <div class="ch-head" aria-hidden="true">
+      <svg class="ico"><use href="#i-bolt"/></svg>
+      <p class="serif-word">Do you</p>
+      <div class="word3d" data-word="hate" style="--ratio:2.711;--w:600px"><span class="w-fallback">hate</span></div>
+      <p class="ch-copy">exercise? Us too. And there’s no shame in that.</p>
+    </div>
+    <div class="ch-photos single">
+      <figure class="photo" data-tilt="3"><img decoding="async" src="assets/pain-hate.webp" alt="A fed-up character throwing gym equipment out of the window" width="2048" height="1143" loading="lazy"></figure>
+      <span class="sticker" aria-hidden="true"><span>no<br>shame</span></span>
+    </div>
+  </section>
+
+  <section class="versus" id="versus" aria-labelledby="t-vs">
+    <h2 class="sr-only" id="t-vs">Traditional gyms versus Wiggle Room</h2>
+    <div class="vs-stage" id="vsStage">
+      <div class="vs-row">
+        <figure class="photo vcard left" id="vcL"><picture><source srcset="assets/gif-gyms-poster.webp" media="(prefers-reduced-motion: reduce)"><img decoding="async" src="assets/gif-gyms.webp" alt="A coach in sunglasses yelling “Crush your goals!” at struggling gym-goers" width="360" height="640"></picture><figcaption>Traditional gyms</figcaption></figure>
+        <div class="vs-slot word3d" data-word="vs" style="--ratio:1.4"><span class="w-fallback">vs</span></div>
+        <figure class="photo vcard right" id="vcR"><picture><source srcset="assets/gif-wiggle-poster.webp" media="(prefers-reduced-motion: reduce)"><img decoding="async" src="assets/gif-wiggle.webp" alt="A laughing coach and friends dancing under a “Fuck exercise!” speech bubble" width="360" height="640"></picture><figcaption>Wiggle Room</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement" id="statement" aria-labelledby="t-st">
+    <h2 class="sr-only" id="t-st">Join low-stakes, zero-judgment movement classes led by your favorite creators.</h2>
+    <p class="big-serif" id="bigSerif" aria-hidden="true"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg>Join <em>low-stakes, zero-judgment</em> movement classes led by your favorite creators.</p>
+  </section>
+
+  <section class="creators" id="creators" aria-labelledby="t-cr">
+    <h2 class="sr-only" id="t-cr">Upcoming classes</h2>
+    <div class="cr-stage" id="crStage">
+      <div class="tarot-row" id="tarotRow">
+        <div class="tcol">
+          <div class="tarot"><img decoding="async" src="assets/creator-comedian.webp" alt="Fuzzy comedian laughing at a microphone" width="1024" height="1024" loading="lazy"><p class="tarot-banner">THE COMEDIAN</p><div class="tarot-stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div></div>
+          <div class="tinfo"><p class="who">Daniel <span>(Comedian)</span></p><blockquote>“Come do Zumba with me. We can hate exercise together.”</blockquote><p class="when"><svg aria-hidden="true"><use href="#i-cal"/></svg>Join me in January 2027</p></div>
+        </div>
+        <div class="tcol">
+          <div class="tarot"><img decoding="async" src="assets/creator-streamer.webp" alt="Fuzzy Twitch streamer with headset and controller" width="1024" height="1024" loading="lazy"><p class="tarot-banner">THE STREAMER</p><div class="tarot-stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div></div>
+          <div class="tinfo"><p class="who">Zinia <span>(Twitch streamer)</span></p><blockquote>“Fuck exercise. Let’s do some chill yoga while we discuss GTA 6.”</blockquote><p class="when"><svg aria-hidden="true"><use href="#i-cal"/></svg>Join me in February 2027</p></div>
+        </div>
+        <div class="tcol">
+          <div class="tarot"><img decoding="async" src="assets/creator-chef.webp" alt="Fuzzy chef laughing with a wooden spoon" width="1024" height="1024" loading="lazy"><p class="tarot-banner">THE CHEF</p><div class="tarot-stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div></div>
+          <div class="tinfo"><p class="who">Albie Marcus <span>(Chef)</span></p><blockquote>“Let’s get our calisthenics mode on!”</blockquote><p class="when"><svg aria-hidden="true"><use href="#i-cal"/></svg>Join me in March 2027</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="join" id="join" aria-labelledby="t-join">
+    <h2 class="sr-only" id="t-join">Join 100+ others who are ready to make exercise fun again!</h2>
+    <p class="lead" aria-hidden="true"><svg class="ico"><use href="#i-heart"/></svg>Join <em><span class="count">100</span>+ others</em> who are ready to make exercise</p>
+    <div class="word3d" data-word="fun" style="--ratio:2.576;--w:520px" aria-hidden="true"><span class="w-fallback">fun</span></div>
+    <p class="lead after" aria-hidden="true">again!</p>
+    <form class="join-form" id="waitlist-form" method="post">
+      <fieldset id="plans">
+        <legend>How much would you be willing to pay?</legend>
+        <div class="prices">
+          <div class="price-wrap"><label class="price" for="plan10"><input type="radio" name="plan" id="plan10" value="9.99" required><span class="amt">9.99€</span><span class="what">Access to 1 session</span></label></div>
+          <div class="price-wrap"><label class="price" for="plan30"><input type="radio" name="plan" id="plan30" value="29.99"><span class="amt">29.99€</span><span class="what">Access to 8 sessions<br>No gym access</span><span class="perk">Get 10€ back if you attend 80% of sessions</span></label></div>
+          <div class="price-wrap"><label class="price" for="plan40"><input type="radio" name="plan" id="plan40" value="39.99"><span class="amt">39.99€</span><span class="what">Access to 8 sessions<br>Access to gym for 1 month</span></label></div>
+        </div>
+      </fieldset>
+      <label class="waitlist-name" for="waitlist-name">
+        Enter your name
+        <input id="waitlist-name" type="text" autocomplete="name" maxlength="100" required>
+      </label>
+      <button class="pill join-btn" type="submit" disabled>Join the waitlist</button>
+      <p id="waitlist-status" role="status"></p>
+    </form>
+    <footer class="foot">
+      <svg viewBox="0 0 1536 1024" role="img" aria-label="Wiggle Room"><use href="#logo"/></svg>
+      <p>Low-stakes, zero-judgment movement classes. © 2026 Wiggle Room</p>
+    </footer>
+  </section>
+</main>
